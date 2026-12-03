@@ -19,7 +19,7 @@
 <!-- SOCIALS -->
 <a href="https://www.linkedin.com/in/arshiyan-ansari"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="arshiyanansari0407@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<img src="https://github.com/arshiyanansari0407-hash" alt="profile views">
+<a ><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=portfolio&logoColor=white" alt="Portfolio"></a>
 
 </div>
 
@@ -27,21 +27,20 @@
 
 ## `` Who am I 
 
-```console
-Intro
-```
-
 Hi, I'm Arshiyan Ansari. Full-Stack Developer & Software Engineering specializing in the MERN stack, JavaScript/TypeScript and Python AI integration for web and mobile platforms.
 
-- Role **Full-Stack Developer | Junior Software Developer**
+- Role: **Full-Stack Developer | Junior Software Developer**
 - Experience **Completed a Software Engineering internship at 369innovation,contributing to full-stack web and mobile application development.**
-- Backend Development **Built 15+ RESTful APIs using Node.js and Express.js, implementing JWT authentication, request validation, middleware, and API security.**
+- Backend Development: **Built 15+ RESTful APIs using Node.js and Express.js, implementing JWT authentication, request validation, middleware, and API security.**
 - Database & Security: **Worked with MongoDB, Mongoose, MySQL, authentication, and access control for 3 user roles.**
-- AI Engineering **Developing my knowledge of Python, AI Engineering, LLM integration, and prompt engineering through coursework and practical learning.**
-- Projects **Built a full-stack eCommerce and factory order management application featuring 13+ REST APIs and 9 responsive pages.**
-- Teamwork **Collaborated with a 4-developer team and resolved 30+ application bugs.**
-- Learning **Advanced MERN Architecture + AI Model Integration**
-- Fun fact **I enjoy turning ideas into practical applications and continuously learning new technologies.**
+- AI Engineering: **Developing my knowledge of Python, AI Engineering, LLM integration, and prompt engineering through coursework and practical learning.**
+- Projects: 
+- **Plywood-Fullstack (Naaz Industrial Plywood): Built a full-stack e-commerce and factory order management application featuring RESTful APIs, secure JWT authentication, and 9+ responsive pages using React 19, Node.js, Express, MongoDB, and Tailwind CSS. ([Repo](https://github.com/arshiyanansari0407-hash/Plywood-Fullstack))**
+  - **Paid-Ranking-Platform: Developed a real-time paid ranking and bidding platform with live leaderboards, optimized Firebase Firestore schemas, security rules, and Razorpay SDK payment integration using TypeScript, React, and Vite. ([Repo](https://github.com/arshiyanansari0407-hash/Paid-ranking-platform))**
+  - **Portofolio: Designed and built a responsive personal developer portfolio showcasing full-stack projects, technical skills, and experience using JavaScript and React. ([Repo](https://github.com/arshiyanansari0407-hash/Portofolio))**
+- Teamwork: **Collaborated with a 4-developer team and resolved 30+ application bugs.**
+- Learning: **Advanced MERN Architecture + AI Model Integration**
+- Fun fact: **I enjoy turning ideas into practical applications and continuously learning new technologies.**
 
 <br>
 
@@ -49,7 +48,7 @@ Hi, I'm Arshiyan Ansari. Full-Stack Developer & Software Engineering specializin
 
 ## Toolbox
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,py,html,css,tailwind,mui,redis,git,github,vscode,postman&perline=9" alt="tech stack">
+<img src="https://skillicons.dev/icons?i=js,ts,mysql,react,vite,firebase,nodejs,express,mongodb,py,html,css,tailwind,mui,redis,git,github,vscode,vercel,npm,linux,postman&perline=9" alt="tech stack">
 
 </div>
 
@@ -193,9 +192,19 @@ Hi, I'm Arshiyan Ansari. Full-Stack Developer & Software Engineering specializin
   </thead>
   <tbody>
     <tr>
+      <td><b><a href="https://ranklov.com/">Paid-ranking-platform</a></b></td>
+      <td><a href="https://ranklov.com/">ranklov.com</a></td>
+      <td><code>React</code> <code>Vite</code> <code>Tailwind</code> <code>Firebase</code> <code>Razorpay SDK</code></td>
+    </tr>
+    <tr>
+      <td><b><a href="https://github.com/arshiyanansari0407-hash/Portofolio">Portofolio</a></b></td>
+      <td><a href="https://portofolio-krmz.vercel.app/">Portfolio Live</a></td>
+      <td><code>Javascript</code> <code>React</code> <code>Vite</code> <code>HTML5</code> <code>CSS3</code> <code>Firebase</code></td>
+    </tr>
+    <tr>
       <td><b><a href="https://github.com/arshiyanansari0407-hash/Plywood-Fullstack">Plywood Fullstack</a></b></td>
       <td><a href="https://plywood-fullstack.vercel.app/">plywood-fullstack.vercel.app</a></td>
-      <td><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></td>
+      <td><code>React</code> <code>Node.js</code> <code>Express</code> <code>Tailwind</code> <code>shadcn/ui</code> <code>MongoDB</code></td>
     </tr>
     <tr>
       <td><b><a href="https://github.com/arshiyanansari0407-hash/TradingBot">TradingBot</a></b></td>
