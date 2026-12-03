@@ -19,7 +19,7 @@
 <!-- SOCIALS -->
 <a href="https://www.linkedin.com/in/arshiyan-ansari"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="arshiyanansari0407@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a ><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=portfolio&logoColor=white" alt="Portfolio"></a>
+<a href="https://portofolio-krmz.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=portfolio&logoColor=white" alt="Portfolio"></a>
 
 </div>
 
@@ -36,7 +36,7 @@ Hi, I'm Arshiyan Ansari. Full-Stack Developer & Software Engineering specializin
 - AI Engineering: **Developing my knowledge of Python, AI Engineering, LLM integration, and prompt engineering through coursework and practical learning.**
 - Projects: 
 - **Plywood-Fullstack (Naaz Industrial Plywood): Built a full-stack e-commerce and factory order management application featuring RESTful APIs, secure JWT authentication, and 9+ responsive pages using React 19, Node.js, Express, MongoDB, and Tailwind CSS. ([Repo](https://github.com/arshiyanansari0407-hash/Plywood-Fullstack))**
-  - **Paid-Ranking-Platform: Developed a real-time paid ranking and bidding platform with live leaderboards, optimized Firebase Firestore schemas, security rules, and Razorpay SDK payment integration using TypeScript, React, and Vite. ([Repo](https://github.com/arshiyanansari0407-hash/Paid-ranking-platform))**
+  - **Paid-Ranking-Platform: Developed a real-time paid ranking and bidding platform with live leaderboards, optimized Firebase Firestore schemas, security rules, and Razorpay SDK payment integration using TypeScript, React, and Vite. ([Link](https://ranklov.com/))**
   - **Portofolio: Designed and built a responsive personal developer portfolio showcasing full-stack projects, technical skills, and experience using JavaScript and React. ([Repo](https://github.com/arshiyanansari0407-hash/Portofolio))**
 - Teamwork: **Collaborated with a 4-developer team and resolved 30+ application bugs.**
 - Learning: **Advanced MERN Architecture + AI Model Integration**
